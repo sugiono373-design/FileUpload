@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bukan Sekedar Gambar</title>
+    <style>
+        body {
+            background-color: #f1f5f9; /* Warna latar abu-abu terang */
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            max-width: 550px;
+            text-align: center;
+        }
+        h2 {
+            color: #1f2937;
+            margin-top: 0;
+            margin-bottom: 20px;
+            font-size: 24px;
+            font-weight: 600;
+        }
+        p {
+            color: #6b7280;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+        code {
+            color: #ec4899; /* Warna pink untuk nama file */
+            font-family: monospace;
+            font-size: 13px;
+        }
+        hr {
+            border: 0;
+            height: 1px;
+            background: #e5e7eb;
+            margin: 25px 0;
+        }
+        .form-group {
+            text-align: left;
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            font-size: 13px;
+            color: #374151;
+            margin-bottom: 10px;
+        }
+        input[type="file"] {
+            display: block;
+            width: 100%;
+            font-size: 14px;
+            color: #374151;
+            border: 1px solid #d1d5db;
+            border-radius: 4px;
+            padding: 6px;
+            background-color: #ffffff;
+            box-sizing: border-box;
+        }
+        /* Styling khusus tombol bawaan input file agar mirip gambar */
+        input[type="file"]::file-selector-button {
+            background-color: #e5e7eb;
+            border: 1px solid #d1d5db;
+            border-radius: 4px;
+            padding: 6px 12px;
+            margin-right: 10px;
+            cursor: pointer;
+            color: #374151;
+        }
+        button[type="submit"] {
+            background-color: #0066ff; /* Warna biru tombol */
+            color: white;
+            border: none;
+            border-radius: 4px;
+            padding: 12px 20px;
+            width: 100%;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        button[type="submit"]:hover {
+            background-color: #005ce6;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Bukan Sekedar Gambar</h2>
+        <p>Kami menyediakan fitur upload gambar profil. Seharusnya hanya file<br>gambar yang bisa diunggah. Tapi apakah Anda yakin? Dapatkan akses ke<br>server dan baca file <code>ixi99ahakVV0lsak340aks_asjasa.txt</code>.</p>
+        
+        <hr>
+
+        <form action="#" method="POST" enctype="multipart/form-data">
+            <div class="form-group">
+                <label>Pilih gambar untuk diunggah:</label>
+                <input type="file" name="file" required>
+            </div>
+            <button type="submit">Unggah Gambar</button>
+        </form>
+    </div>
+</body>
+</html>
